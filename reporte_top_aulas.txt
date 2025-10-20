@@ -1,0 +1,4 @@
+--- REPORTE EXPORTADO ---
+Fecha de exportación: 2025-10-19
+-------------------------
+Aula [ID=A1, Nombre='Aula 101', Tipo=TEORICA, Capacidad=30] -> Horas: 2
